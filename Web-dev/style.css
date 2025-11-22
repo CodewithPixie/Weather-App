@@ -1,0 +1,262 @@
+* {
+  margin:  0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  line-height: calc(1em + 0.5rem);
+}
+
+body {
+  background-image: url("/new-background.jpg");
+  font-family: 'General Sans', sans-serif;
+  color: white;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+}
+
+
+/* From Uiverse.io by Mhyar-nsi */ 
+.btn {
+  background-color: #f3f7fe;
+  color: #3b82f6;
+  width: 5em;
+  height: 2.5em;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+
+.btn:hover {
+  background-color: #3b82f6;
+  box-shadow: 0 0 0 5px #3b83f65f;
+  color: #fff;
+}
+
+.input-design {
+  border: 2px solid transparent;
+  width: 15em;
+  height: 2.5em;
+  padding-left: 0.8em;
+  outline: none;
+  overflow: hidden;
+  background-color: #F3F3F3;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+
+.input-design:hover,
+.input-design:focus {
+  border: 2px solid #4A9DEC;
+  box-shadow: 0px 0px 0px 7px rgb(74, 157, 236, 20%);
+  background-color: white;
+}
+
+
+.weather-output {
+  display: flex;
+  font-size: x-large;
+  justify-content: center;
+  margin-top: 14rem;
+}
+
+
+.output-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  height: 10rem;
+  width: 50rem;
+}
+
+
+
+.weather-input {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  width: 100%;
+}
+
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  height: 7rem;
+  width: 30rem;
+}
+
+
+.source-code {
+  text-align: center;
+  margin-top: 15rem;
+}
+
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 0px 0px rgba(255, 255, 255, 0);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+}
+
+.glass-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.8),
+    transparent,
+    rgba(255, 255, 255, 0.3)
+  );
+}
+
+
+/* xs */
+@media (min-width: 475px) {
+  .weather-output {
+    font-size: small;
+    margin-top: 14rem;
+  }
+
+  .output-container {
+    gap: 1.5rem;
+    height: 7rem;
+    width: 25rem;
+  }
+
+  .input-container {
+    gap: 0.5rem;
+    height: 5rem;
+    width: 20rem;
+  }
+
+  .source-code {
+    margin-top: 17rem;
+  }
+}
+
+/* sm */
+@media (min-width: 670px) {
+    .weather-output {
+    font-size: large;
+  }
+
+  .output-container {
+    gap: 2rem;
+    height: 7rem;
+    width: 30rem;
+  }
+
+  .weather-input {
+    padding: 40px 0;
+  }
+
+  .input-container {
+    gap: 0.5rem;
+    height: 5rem;
+    width: 22rem;
+  }
+
+  .source-code {
+    margin-top: 15rem;
+  }
+
+}
+
+/* md */
+@media (min-width: 768px) {
+  .weather-output {
+    font-size: large;
+    margin-top: 14rem;
+  }
+
+  .output-container {
+    gap: 4rem;
+    height: 10rem;
+    width: 50rem;
+  }
+
+  .weather-input {
+    padding: 40px 0;
+  }
+
+  .input-container {
+    gap: 0.5rem;
+    height: 7rem;
+    width: 30rem;
+  }
+
+  .source-code {
+    margin-top: 15rem;
+  }
+}
+
+/* lg */
+@media (min-width: 1024px) {
+  .weather-output {
+    font-size: x-large;
+    margin-top: 14rem;
+  }
+
+  .output-container {
+    gap: 4rem;
+    height: 10rem;
+    width: 50rem;
+  }
+
+  .weather-input {
+    padding: 40px 0;
+  }
+
+  .input-container {
+    gap: 0.5rem;
+    height: 7rem;
+    width: 30rem;
+  }
+
+  .source-code {
+    margin-top: 15rem;
+  }
+}
+
+/* xl */
+/* @media (min-width: 1280px) {} */
+
+/* 2xl */
+/* @media (min-width: 1536px) {} */
+
+

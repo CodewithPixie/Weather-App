@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="util.css">
+  <title>Weather App</title>
+</head>
+<body>
+      <header>
+            <h1 class="title">Weather App</h1>  
+      </header>
+      <main>
+          <section class="weather-output container">
+              <div class="output-container glass-card">
+                  <h2 id="temperature">28°C</h2>
+                  <p id="location">Philippines</p>
+                  <p id="description">overcast clouds</p>
+              </div>
+          </section>
+          <section class="weather-input container">
+               <div class="input-container glass-card">
+                  <input type="text" class="input-design" id="local-input" placeholder="Search for country">
+                  <button class="btn" id="search-btn">Search</button>
+               </div>
+          </section>  
+      </main>
+      <footer>
+          <section class="source-code container">
+              <h3>Develop by Pixie</h3>
+          </section>
+      </footer>
+    <script src="index.js"></script>
+</body>
+</html>
